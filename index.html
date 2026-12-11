@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+    <title>E-commerce product page</title>
+    <link rel="stylesheet" href="/index.css">
+</head>
+
+<body>
+
+    <div class="light-box">
+
+        <div class="lb-cont">
+
+            <img class="lb-close" src="/images/icon-close.svg" alt="close">
+
+            <div class="lb-big-display">
+                <img class="previous" src="/images/icon-previous.svg" alt="previous">
+                <img class="prdt-big" src="/images/image-product-1.jpg" alt="product">
+                <img class="next" src="/images/icon-next.svg" alt="next">
+            </div>
+
+            <div class="lb-thumb-grp">
+                <div class="lb-thumb-cont">
+                    <img class="lb-thumb-1" src="/images/image-product-1-thumbnail.jpg" alt="thumb-1">
+                </div>
+                <div class="lb-thumb-cont">
+                    <img class="lb-thumb-2" src="/images/image-product-2-thumbnail.jpg" alt="thumb-2">
+                </div>
+                <div class="lb-thumb-cont">
+                    <img class="lb-thumb-3" src="/images/image-product-3-thumbnail.jpg" alt="thumb-3">
+                </div>
+                <div class="lb-thumb-cont">
+                    <img class="lb-thumb-4" src="/images/image-product-4-thumbnail.jpg" alt="thumb-4">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container">
+
+        <header class="head">
+
+            <button class="ham-menu-btn" onclick="fnlHamMenu()">
+                <img class="menu-icon" src="/images/icon-menu.svg" alt="menu">
+            </button>
+
+            <img class="logo" src="./images/logo.svg" alt="logo">
+
+            <nav class="nav-cont">
+                <ul>
+                    <li>
+                        <span class="nav-items">Collections</span>
+                        <span class="nav-hover"></span>
+                    </li>
+                    <li>
+                        <span class="nav-items">Men</span>
+                        <span class="nav-hover"></span>
+                    </li>
+                    <li>
+                        <span class="nav-items">Women</span>
+                        <span class="nav-hover"></span>
+                    </li>
+                    <li>
+                        <span class="nav-items">About</span>
+                        <span class="nav-hover"></span>
+                    </li>
+                    <li>
+                        <span class="nav-items">Contact</span>
+                        <span class="nav-hover"></span>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="utils">
+                <button class="cart" onclick="fnlcartOpen()">
+                    <img class="cart-icon" src="/images/icon-cart.svg" alt="cart">
+                    <span class="cart-badge">0</span>
+                </button>
+                <div class="avatar-cont">
+                    <img class="avatar-img" src="/images/image-avatar.png" alt="avatar-img">
+                </div>
+
+                <div class="cart-card">
+
+                    <div class="cart-head">Cart</div>
+
+                    <div class="empty">Your cart is empty</div>
+
+                    <div class="cart-items-grp">
+
+                        <div class="items-cont">
+                            <img class="cart-thumb-icon" src="/images/image-product-1-thumbnail.jpg"
+                                alt="cart-thum-icon">
+
+                            <div class="item-nme">
+                                <span>Fall Limited Edition Sneakers</span>
+                                <div class="item-price-grp">
+                                    <span class="pricexcnt">$125.00 x 0</span>
+                                    <span class="total">$0</span>
+                                </div>
+                            </div>
+                            <button class="delete-btn" onclick="fnldelete()">
+                                <img class="delete-icon" src="/images/icon-delete.svg" alt="delete-icon">
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <button class="chk-btn">Checkout</button>
+                </div>
+            </div>
+
+        </header>
+
+        <main class="main">
+
+            <div class="left-cont">
+
+                <div class="big-display">
+                    <img class="big-display-img" src="/images/image-product-1.jpg" alt="product">
+                </div>
+
+                <div class="thumb-grp">
+                    <div class="thumb-cont">
+                        <img class="thumb-1" src="/images/image-product-1-thumbnail.jpg" alt="thumb-1">
+                    </div>
+                    <div class="thumb-cont">
+                        <img class="thumb-2" src="/images/image-product-2-thumbnail.jpg" alt="thumb-2">
+                    </div>
+                    <div class="thumb-cont">
+                        <img class="thumb-3" src="/images/image-product-3-thumbnail.jpg" alt="thumb-3">
+                    </div>
+                    <div class="thumb-cont">
+                        <img class="thumb-4" src="/images/image-product-4-thumbnail.jpg" alt="thumb-4">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="right-cont">
+
+                <div class="brand-head">Sneaker Company</div>
+                <div class="prod-nme">Fall Limited Edition Sneakers</div>
+                <p class="prod-desc">
+                    These low-profile sneakers are your perfect casual wear companion. Featuring a
+                    durable rubber outer sole, they’ll withstand everything the weather can offer.
+                </p>
+
+                <div class="price-grp">
+                    <span class="price">$125.00</span>
+                    <span class="discount">50%</span>
+                </div>
+
+                <div class="price-cut">$250.00</div>
+
+                <div class="order-grp">
+
+                    <div class="count-grp">
+                        <button class="minus" onclick="fnlminus()"><img class="minus-icon" src="/images/icon-minus.svg"
+                                alt=""></button>
+                        <div class="count">0</div>
+                        <button class="plus" onclick="fnlplus(this)"><img class="plus-icon" src="/images/icon-plus.svg"
+                                alt=""></button>
+                    </div>
+
+                    <button class="add-cart-btn" onclick="fnladdcart()">
+                        <img class="cart-icon-btn" src="/images/icon-cart.svg" alt="cart">
+                        Add to cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script>
+
+        let count = 0;
+        let imgRef = 1;
+
+        const countEle = document.querySelector(".count");
+        const cartbadgeEle = document.querySelector(".cart-badge");
+
+        const cartCardEle = document.querySelector(".cart-card");
+        const emptyEle = document.querySelector(".empty");
+        const cartItemsGrpEle = document.querySelector(".cart-items-grp");
+        const totalEle = document.querySelector(".total");
+        const priceXcntEle = document.querySelector(".pricexcnt");
+
+        const orderBtn = document.querySelector(".chk-btn");
+
+        const bigDispImg = document.querySelector(".big-display-img");
+        const thumbContEle = document.querySelectorAll(".thumb-cont");
+        thumbContEle[0].classList.add("active");
+
+        const lightBox = document.querySelector(".light-box");
+        const lbClose = document.querySelector(".lb-close");
+        const lbBigDispImg = document.querySelector(".prdt-big");
+        const lbThumbContEle = document.querySelectorAll(".lb-thumb-cont");
+        lbThumbContEle[0].classList.add("active");
+
+        const previous = document.querySelector(".previous");
+        const next = document.querySelector(".next");
+
+        const menuIcon = document.querySelector(".menu-icon");
+        const navContEle = document.querySelector(".nav-cont");
+
+        function fnlminus() {
+            if (count > 0) {
+                count--;
+                countEle.textContent = count;
+            }
+        }
+
+        function fnlplus() {
+            if (count >= 0) {
+                count++;
+                countEle.textContent = count;
+            }
+        }
+
+        function fnladdcart() {
+            if (count <= 0) {
+                cartbadgeEle.textContent = "0";
+                return alert("No items purchased !!!");
+            }
+            cartbadgeEle.textContent = count || "0";
+        }
+
+        function fnlcartOpen() {
+            cartCardEle.classList.toggle("active");
+
+            let val = Number(cartbadgeEle.textContent);
+
+            if (cartCardEle.classList.contains("active")) {
+                cartCardEle.style.display = "block";
+                if (val >= 1) {
+                    emptyEle.style.display = "none";
+                    cartItemsGrpEle.style.display = "block";
+                    orderBtn.style.display = "block";
+                    priceXcntEle.textContent = `$125.00 x ${val}`;
+                    totalEle.textContent = `$${125.00 * val}`;
+                } else {
+                    emptyEle.style.display = "block";
+                    cartItemsGrpEle.style.display = "none";
+                    orderBtn.style.display = "none";
+                    priceXcntEle.textContent = "$125.00 x 0";
+                    totalEle.textContent = "$0";
+                }
+            } else {
+                cartCardEle.style.display = "none";
+            }
+        }
+
+        function fnldelete() {
+            cartbadgeEle.textContent = "0";
+            priceXcntEle.textContent = "$125.00 x 0";
+            totalEle.textContent = "$0";
+            cartItemsGrpEle.style.display = "none";
+            orderBtn.style.display = "none";
+            emptyEle.style.display = "block";
+        }
+
+        thumbContEle.forEach((thumb, index) => {
+            imgRef = 0;
+            thumb.addEventListener("click", () => {
+                thumbContEle.forEach(item => item.classList.remove("active"));
+                thumb.classList.add("active");
+                bigDispImg.src = `/images/image-product-${index + 1}.jpg`;
+                imgRef = index + 1;
+            })
+        })
+
+        bigDispImg.addEventListener("click", () => {
+            lightBox.style.display = "flex";
+        })
+
+        lbClose.addEventListener("click", () => {
+            lightBox.style.display = "none";
+        })
+
+        lbThumbContEle.forEach((thumb, index) => {
+            thumb.addEventListener("click", () => {
+                lbThumbContEle.forEach(item => item.classList.remove("active"));
+                thumb.classList.add("active");
+                lbBigDispImg.src = `/images/image-product-${index + 1}.jpg`;
+            })
+        })
+
+        previous.addEventListener("click", () => {
+            let crntImg = Number(lbBigDispImg.src.split("-")[2].charAt(0));
+            crntImg = crntImg === 1 ? 4 : crntImg - 1;
+            lbBigDispImg.src = `/images/image-product-${crntImg}.jpg`;
+        })
+
+        next.addEventListener("click", () => {
+            let crntImg = Number(lbBigDispImg.src.split("-")[2].charAt(0));
+            crntImg = crntImg === 4 ? 1 : crntImg + 1;
+            lbBigDispImg.src = `/images/image-product-${crntImg}.jpg`;
+        })
+
+        function fnlHamMenu() {
+            navContEle.classList.toggle("active");
+
+            if (navContEle.classList.contains("active")) {
+                menuIcon.src = "/images/icon-close.svg";
+            } else {
+                menuIcon.src = "/images/icon-menu.svg";
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>
